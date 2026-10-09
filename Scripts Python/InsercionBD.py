@@ -3,6 +3,8 @@ from sqlalchemy import create_engine
 import os
 import time
 
+import utils.transport
+import utils.session
 class ValidadorEInsertador:
     def __init__(self, user, password, host, db_name):
         cadena_conexion = f"mysql+pymysql://{user}:{password}@{host}/{db_name}"
